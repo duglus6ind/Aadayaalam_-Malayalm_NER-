@@ -1,0 +1,9 @@
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python-generated files and local virtual environment
+__pycache__/
+*.py[cod]
+/backend/venv/
